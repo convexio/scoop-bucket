@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "CLI for the Strataplane telemetry agent control plane",
   "homepage": "https://www.strataplane.com",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://dl.strataplane.com/strataplane/1.1.0/stratactl-1.1.0-windows-amd64.zip",
-      "hash": "4d808a3ea22647be4ab645add94a516d65d2e87a60473cf4289732e044cc5d7a"
+      "url": "https://dl.strataplane.com/strataplane/1.2.0/stratactl-1.2.0-windows-amd64.zip",
+      "hash": "0ed0f1832014559094a86e33d38b3f769533ca3ba4c3b86b9e7db5abaece2dd1"
     },
     "arm64": {
-      "url": "https://dl.strataplane.com/strataplane/1.1.0/stratactl-1.1.0-windows-arm64.zip",
-      "hash": "44da59831f625ffac36210407dc26ef8f3bde50b4b3777a6d4a390f9cb474f40"
+      "url": "https://dl.strataplane.com/strataplane/1.2.0/stratactl-1.2.0-windows-arm64.zip",
+      "hash": "96d19535f63e4f86938b48b2c75b01bd2c59a85b00d7c1dd72c833af0f10d556"
     }
   },
   "bin": "stratactl.exe",
