@@ -1,0 +1,30 @@
+{
+  "version": "0.1.2",
+  "description": "CLI for the Excubio deterministic event correlation and on-call control plane",
+  "homepage": "https://www.excubio.com",
+  "license": {
+    "identifier": "Proprietary",
+    "url": "https://www.excubio.com"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://dl.excubio.com/excubio/0.1.2/excubio-0.1.2-windows-amd64.zip",
+      "hash": "909aab81468459fb588992f135ba058825312b314f4706a1166faf2278f7d30d"
+    }
+  },
+  "bin": "excubio.exe",
+  "checkver": {
+    "url": "https://dl.excubio.com/excubio/latest.json",
+    "jsonpath": "$.version"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://dl.excubio.com/excubio/$version/excubio-$version-windows-amd64.zip"
+      }
+    },
+    "hash": {
+      "url": "https://dl.excubio.com/excubio/$version/SHA256SUMS"
+    }
+  }
+}
