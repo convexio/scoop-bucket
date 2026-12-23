@@ -1,5 +1,5 @@
 {
-  "version": "0.4.3",
+  "version": "0.4.4",
   "description": "CLI for Seponio enterprise backup, searchable data vault, and Cedar-guarded MCP",
   "homepage": "https://www.seponio.com",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://dl.seponio.com/seponio/0.4.3/seponio-0.4.3-windows-amd64.zip",
-      "hash": "3fc2dbc904a3c0e538dd6959e213e0c35084958020c5a9fcee48d6ca19fae140"
+      "url": "https://dl.seponio.com/seponio/0.4.4/seponio-0.4.4-windows-amd64.zip",
+      "hash": "713ea79852659f8379507b7715b57fddd7790ee0acc83f0c82f19d2ef849883f"
     }
   },
   "bin": "seponio.exe",
