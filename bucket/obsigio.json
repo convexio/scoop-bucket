@@ -1,5 +1,5 @@
 {
-  "version": "0.9.1",
+  "version": "0.10.0",
   "description": "CLI for the Obsigio zero-trust enterprise agentic control plane",
   "homepage": "https://www.obsigio.com",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://dl.obsigio.com/obsigio/0.9.1/obsigio-0.9.1-windows-amd64.zip",
-      "hash": "5ce4fe990451fd7ba498add247fc1a5081a9a28e2c8e7e2d866fd756b5e12889"
+      "url": "https://dl.obsigio.com/obsigio/0.10.0/obsigio-0.10.0-windows-amd64.zip",
+      "hash": "f6500ebcc3e331a77628a43d2aa56246458127811e671097c5568e66b5488d69"
     }
   },
   "bin": "obsigio.exe",
